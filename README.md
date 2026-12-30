@@ -14,7 +14,3 @@
 > **Education:** Faculty of Automatic Control and Computer Science UPB (2023-2027)
 >
 > **My interests:** Software Engineering, Investing
-
-<br>
-
-<img src="https://github-readme-stats.vercel.app/api?username=calinstefan025&theme=monokai&show_icons=true&hide_border=true" />
